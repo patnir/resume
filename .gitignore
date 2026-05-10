@@ -1,0 +1,8 @@
+*.pdf
+*.log
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+.DS_Store
