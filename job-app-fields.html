@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job App Quick Copy</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f0f0f; color: #e0e0e0; padding: 20px; }
+  h1 { font-size: 18px; margin-bottom: 16px; color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 8px; }
+  .field { display: flex; align-items: center; background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 6px; padding: 8px 12px; cursor: pointer; transition: border-color 0.15s; }
+  .field:hover { border-color: #555; }
+  .field:active { background: #222; }
+  .label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 0.5px; min-width: 100px; flex-shrink: 0; }
+  .value { font-size: 14px; color: #fff; flex: 1; user-select: all; }
+  .copied { border-color: #4ade80 !important; }
+  .copied .label { color: #4ade80; }
+  .section { margin-top: 16px; margin-bottom: 8px; font-size: 13px; color: #666; text-transform: uppercase; letter-spacing: 1px; grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<h1>Job App Quick Copy — click any field</h1>
+
+<div class="grid">
+  <div class="section">Personal</div>
+  <div class="field" onclick="copyField(this)"><span class="label">Full Name</span><span class="value">Rahul Patni</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">First Name</span><span class="value">Rahul</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Last Name</span><span class="value">Patni</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Email</span><span class="value">rahul20patni@gmail.com</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Phone</span><span class="value">765-838-9589</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Citizenship</span><span class="value">U.S. Citizen</span></div>
+
+  <div class="section">Location</div>
+  <div class="field" onclick="copyField(this)"><span class="label">City</span><span class="value">Seattle</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">State</span><span class="value">Washington</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">State Abbr</span><span class="value">WA</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Zip Code</span><span class="value">98101</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Country</span><span class="value">United States</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">City, State</span><span class="value">Seattle, WA</span></div>
+
+  <div class="section">Links</div>
+  <div class="field" onclick="copyField(this)"><span class="label">LinkedIn</span><span class="value">https://linkedin.com/in/rahulpatni</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Website</span><span class="value">https://foundingengineer.com</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">GitHub</span><span class="value">https://github.com/patnir</span></div>
+
+  <div class="section">Current Role</div>
+  <div class="field" onclick="copyField(this)"><span class="label">Company</span><span class="value">Coinbase</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Title</span><span class="value">Technical Lead, Base Privacy</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Start Date</span><span class="value">March 2025</span></div>
+
+  <div class="section">Education</div>
+  <div class="field" onclick="copyField(this)"><span class="label">University</span><span class="value">Purdue University</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Degree</span><span class="value">Bachelor of Science in Computer Engineering</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">GPA</span><span class="value">3.97/4.00</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Grad Year</span><span class="value">2018</span></div>
+
+  <div class="section">Work Authorization</div>
+  <div class="field" onclick="copyField(this)"><span class="label">Authorized</span><span class="value">Yes</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Sponsorship</span><span class="value">No</span></div>
+  <div class="field" onclick="copyField(this)"><span class="label">Visa Status</span><span class="value">U.S. Citizen</span></div>
+</style>
+</div>
+
+<script>
+function copyField(el) {
+  const text = el.querySelector('.value').textContent;
+  navigator.clipboard.writeText(text);
+  el.classList.add('copied');
+  setTimeout(() => el.classList.remove('copied'), 600);
+}
+</script>
+</body>
+</html>

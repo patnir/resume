@@ -124,7 +124,7 @@
     
 %-----------SUMMARY-----------
 \section{Summary}
-\small{Rahul is a technical leader with multiple exits who ships fast, acquires customers, and kills what doesn't work. Believes customers are a privilege -- understanding their pain and solving it is the most energizing part of engineering.}
+\small{Technical founder with multiple exits who ships fast and acquires customers. Has built companies from zero, hired and scaled engineering teams, and navigated acquisitions. Understands what to build at each stage from startup to public company.}
 
 %-----------EXPERIENCE-----------
 \section{Industry Experience}
@@ -133,56 +133,41 @@
       {Coinbase}{March 2025 - present}
       {Technical Lead, Base Privacy}{Seattle, WA}
       \resumeItemListStart
-        \resumeItem{Leading private onchain payments rails product and infrastructure built on trusted execution environments, serving Fortune 500 clients (details under NDA)}
-        \resumeItem{Acquired customers and \href{https://blog.base.dev/base-verify}{\underline{launched Base Verify}} -- anti-Sybil verification infrastructure for the Base ecosystem}
+        \resumeItem{Architected payments infrastructure for private onchain rails built on trusted execution environments: ledger accounting, bookkeeping systems, customer-facing APIs, and user interfaces (Rust/Go)}
+        \resumeItem{Designed and shipped \href{https://blog.base.dev/base-verify}{\underline{Base Verify}}, an identity verification infrastructure that scaled to 250K verifications in its first month. Defined observability targets and monitoring to drive scaling decisions}
+        \resumeItem{Drove developer adoption from zero: designed public APIs, built the integration ecosystem, authored end-to-end documentation, and onboarded 10+ partners resulting in 5 production launches}
+        \resumeItem{Led cross-functional integrations with external platforms (TikTok, X, Instagram) including navigating legal approvals and debugging third-party OAuth issues}
+        \resumeItem{Built AI-powered code quality infrastructure: multi-model agent PR review pipeline, automated deduplication and type safety enforcement across Rust services}
       \resumeItemListEnd
 
     \resumeSubheading
       {Ironfish -- \href{https://www.coinbase.com/blog/Coinbase-acquires-team-to-accelerate-privacy-efforts-on-Base}{\underline{acquired by Coinbase}}}{August 2023 - March 2025}
       {Staff Software Engineer}{Seattle, WA}
       \resumeItemListStart
-        \resumeItem{Led bridge integration that unlocked cross-chain liquidity for Ironfish, directly contributing to the acquisition by Coinbase}
+        \resumeItem{Led bridge integration that unlocked cross-chain liquidity for Ironfish's private UTXO chain, directly contributing to the acquisition by Coinbase}
         \resumeItem{Reduced time to connect with max peers by 90\% through peer networking performance improvements}
-        \resumeItem{Integrated FROST protocol multi-signature wallets into the core protocol including Trusted Dealer and Distributed Key Generation}
+        \resumeItem{Shipped the industry's first privacy-preserving multi-signature wallets by implementing FROST threshold signatures into the core protocol}
       \resumeItemListEnd
 
     \resumeSubheading
       {Fire (incubated at \href{https://www.atomic.vc/}{\underline{Atomic}}, \href{https://www.kerberus.com/articles/fire/}{\underline{acquired by Kerberus}})}{November 2021 -- August 2023}
       {Co-Founder/ Lead Engineer}{Seattle, WA}
       \resumeItemListStart
-        \resumeItem{Scaled Fire from 0 to 100,000 weekly active users -- built all infrastructure and product, led a team of 3}
-        \resumeItem{Incubated at Atomic as Engineer in Residence, executing 0-to-1 builds for new Fintech and Crypto companies}
-        \resumeItem{Prototyped a buy-now-pay-later NFT checkout SDK, validated with 20+ NFT companies, and hired a team to execute}
-        \resumeItem{Deployed one of the most popular NFT projects in web3: 20k mints on Ethereum, 15k on Optimism, and 15k on Polygon}
+        \resumeItem{Scaled Fire from 0 to 500K+ monthly active users. Hired, mentored, and managed a team of 3 engineers through to acquisition. Used A/B testing and analytics to drive feature development}
+        \resumeItem{Built a transaction simulation engine that forked the Ethereum blockchain in real-time to preview execution outcomes. Detected malicious or unexpected behavior before users signed, kept current with the latest ERCs and EIPs to cover emerging attack vectors}
+        \resumeItem{Incubated at Atomic as Engineer in Residence. Served as technical cofounder across 5 company formations before joining Fire full-time}
       \resumeItemListEnd
 
     \resumeSubheading
       {Ridgeline }{Oct. 2018 -- Nov. 2021}
       {Technical Lead (Accounting)}{Incline Village, NV}
       \resumeItemListStart
-        \resumeItem{15th employee (over 500 today). Technical lead for the entire accounting product, scaled to 80B AUM}
-        \resumeItem{Built a double-entry accounting system powering transaction processing across the platform}
+        \resumeItem{Joined as the 15th employee and managed 9 engineers across three product teams (fixed income, reconciliation, and core accounting), scaled to 80B AUM}
+        \resumeItem{Designed customer-facing APIs and architected the platform's double-entry accounting system from scratch: automated reconciliation, a configurable rules engine for multi-asset journaling, and fixed income transaction processing}
         \resumeItem{Created a testing framework for microservices that enabled PMs and CPAs to validate code without engineering, reducing release cycles by 70\%}
+        \resumeItem{Conducted 200+ engineering interviews, mentored engineers, and helped define engineering leveling as the company grew from 15 to 250+ employees}
     \resumeItemListEnd
-
-    \resumeSubheading
-      {Microsoft Corporation}{May 2017 -- July 2017}
-      {Software Engineering Intern, Data and Analytics Team}{Redmond, WA}
-      \resumeItemListStart
-        \resumeItem{Achieved 45\% better compression ratio than LZ4 with less memory by designing a time series compression algorithm inspired by Facebook's Gorilla DB}
-      \resumeItemListEnd
   \resumeSubHeadingListEnd
-
-%-----------EXTRA CURRICULAR-----------
-\section{Extra Curricular}
-    \resumeSubHeadingListStart
-      \resumeSubheading
-      {United States Digital Response}{Jul. 2021 - Oct. 2021}
-      {Innovation Fellow}{NYC, NY}
-          \resumeItemListStart
-            \resumeItem{Built and deployed a blood tracking and ordering system for the NYC Fire Department -- mobile app and web admin, onboarded the department onto the product}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -194,7 +179,7 @@
 
 \section{Skills}
     \resumeSubHeadingListStart
-    \custom{Rust, Typescript, React, Python, Go, C\#, GraphQL, AWS, PostgreSQL, NoSQL, Docker, Distributed Systems}{}{}{}
+    \custom{Rust, TypeScript, React, Python, Go, GraphQL, AWS, PostgreSQL, NoSQL, Docker, Kubernetes, Distributed Systems}{}{Blockchain Infrastructure, Ethereum, Smart Contracts, ZKPs, TEEs, AI/LLM Agents}{}
     \resumeSubHeadingListEnd
 
 \end{document}
