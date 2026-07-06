@@ -1,0 +1,185 @@
+%-------------------------
+% Resume in Latex
+% Author : Rahul Patni
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\footnotesize#3} & \textit{\footnotesize#4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\custom}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.95\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      {\footnotesize#1} & #2 \\
+      {\footnotesize#3} & {\footnotesize #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\footnotesize#1} & \textit{\footnotesize #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \footnotesize#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge Rahul Patni} \\[1pt]
+    \footnotesize U.S. Citizen \\
+    \footnotesize 765-838-9589 $|$
+    \href{mailto:rahul20patni@gmail.com}{\underline{rahul20patni@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/rahulpatni}{\underline{linkedin.com/in/rahulpatni}} $|$
+    \href{https://foundingengineer.com}{\underline{foundingengineer.com}}
+\end{center}
+    
+%-----------SUMMARY-----------
+\section{Summary}
+\small{Technical founder with multiple exits who is customer obsessed. Has built companies from the start, hired and scaled engineering teams, and navigated acquisitions.}
+
+%-----------EXPERIENCE-----------
+\section{Industry Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Coinbase}{March 2025 - present}
+      {Technical Lead, Base Privacy}{Seattle, WA}
+      \resumeItemListStart
+        \resumeItem{Shipped \href{https://www.base.org/ledgers}{\underline{Base Ledgers}}: led team implementing correctness guarantees for ordered processing of offchain ledger and onchain settlement events across private payment infrastructure (Rust/Go)}
+        \resumeItem{Shipped \href{https://blog.base.dev/base-verify}{\underline{Base Verify}}: 250K verifications in the first month. Designed public APIs and SDK integrations, authored end-to-end documentation, and personally onboarded 10+ customers}
+        \resumeItem{Defined observability targets, monitoring, and alerting to drive scaling and rollout decisions; conducted launch reviews and bug bashes for high-stakes releases}
+        \resumeItem{Within months of joining, improved server-side reliability after provider outages: redesigned snapshot jobs, added dashboards and alerting, consolidated storage saving ~\$250K annually}
+        \resumeItem{Led new engineering hire onboarding sessions; drove adoption of AI tooling and workflow improvements across the organization}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Ironfish -- \href{https://www.coinbase.com/blog/Coinbase-acquires-team-to-accelerate-privacy-efforts-on-Base}{\underline{acquired by Coinbase}}}{August 2023 - March 2025}
+      {Staff Software Engineer}{Seattle, WA}
+      \resumeItemListStart
+        \resumeItem{Led bridge integration that unlocked cross-chain liquidity for Ironfish's private UTXO chain, directly contributing to the acquisition by Coinbase}
+        \resumeItem{Reduced time to connect with max peers by 90\% through peer networking performance improvements}
+        \resumeItem{Shipped the industry's first privacy-preserving multi-signature wallets by implementing FROST threshold signatures into the core protocol}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Fire (incubated at \href{https://www.atomic.vc/}{\underline{Atomic}}, \href{https://www.kerberus.com/articles/fire/}{\underline{acquired by Kerberus}})}{November 2021 -- August 2023}
+      {Co-Founder/ CTO}{Seattle, WA}
+      \resumeItemListStart
+        \resumeItem{Scaled Fire from 0 to 500K+ monthly active users using A/B testing and analytics to drive feature development, rollout decisions, and acquisition. Hired, mentored, and managed a team of 3 engineers through to acquisition}
+        \resumeItem{Built a transaction simulation engine that forked the Ethereum blockchain in real-time to preview execution outcomes. Detected malicious or unexpected behavior before users signed, kept current with the latest ERCs and EIPs to cover emerging attack vectors}
+        \resumeItem{Incubated at Atomic as Engineer in Residence. Served as technical cofounder across 5 company formations before joining Fire full-time}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Ridgeline }{Oct. 2018 -- Nov. 2021}
+      {Technical Lead (Accounting)}{Incline Village, NV}
+      \resumeItemListStart
+        \resumeItem{Joined as the 15th employee and managed 9 engineers across three product teams (fixed income, reconciliation, and core accounting), scaled to 80B AUM}
+        \resumeItem{Designed customer-facing APIs and architected the platform's double-entry accounting system from scratch: automated reconciliation, a configurable rules engine for multi-asset journaling, and fixed income transaction processing}
+        \resumeItem{Created a self-serve testing framework that enabled PMs and CPAs to validate product behavior without engineering, reducing release cycles by 70\%}
+        \resumeItem{Conducted 200+ engineering interviews, mentored engineers, and helped define engineering leveling as the company grew from 15 to 250+ employees}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Purdue University, West Lafayette, IN}{Aug. 2014 - May 2018}
+      {Bachelor of Science in Computer Engineering}{GPA: 3.97/4.00 }
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+    \resumeSubHeadingListStart
+    \custom{Rust, TypeScript, React, Python, Go, GraphQL, AWS, PostgreSQL, Docker, Kubernetes}{}{Platform Engineering, SDKs, Observability, A/B Testing, Distributed Systems, APIs}{}
+    \resumeSubHeadingListEnd
+
+\end{document}
